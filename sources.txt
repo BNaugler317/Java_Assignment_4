@@ -1,0 +1,10 @@
+src/main/java/com/example/dnd/Equipment.java
+src/main/java/com/example/dnd/DnDClass.java
+src/main/java/com/example/dnd/Race.java
+src/main/java/com/example/dnd/AbilityScores.java
+src/main/java/com/example/dnd/CharacterIO.java
+src/main/java/com/example/dnd/Dice.java
+src/main/java/com/example/dnd/Data.java
+src/main/java/com/example/dnd/SimpleDoc.java
+src/main/java/com/example/dnd/CharacterSheet.java
+src/main/java/com/example/dnd/App.java
